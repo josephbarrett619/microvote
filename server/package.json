@@ -1,0 +1,31 @@
+{
+  "name": "@microvote/server",
+  "version": "0.1.0",
+  "private": true,
+  "description": "MicroVote API: passkey login, ID verification, wallet binding and gasless vote relay",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "tsx watch --env-file=.env src/index.ts",
+    "start": "tsx --env-file=.env src/index.ts",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "tsx --test test/*.test.ts"
+  },
+  "dependencies": {
+    "@simplewebauthn/server": "^13.1.0",
+    "ethers": "^6.13.0",
+    "express": "^5.1.0",
+    "ripple-keypairs": "^3.1.0",
+    "stripe": "^18.0.0",
+    "xrpl": "^5.3.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/node": "^22.0.0",
+    "tsx": "^4.20.0",
+    "typescript": "^6.0.0"
+  }
+}

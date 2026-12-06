@@ -1,0 +1,5 @@
+node_modules/
+server/demo-state/
+.tools/
+mobile/dist/
+.env
